@@ -11,3 +11,13 @@ Change the following from the REGISTER to "rPassword" or "rEmail respectively :
 *id of PASSWORD
 *label for EMAIL
 *label for PASSWORD
+
+
+Another change
+replace this button from <input>
+<button class="btn" id="submitSignUp"> Sign Up</button>
+
+REMOVED:
+name="fName"
+name="lName"
+name="rEmail"
